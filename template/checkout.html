@@ -1,0 +1,129 @@
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<div class="container my-5">
+    <div class="row g-5">
+        <div class="col-md-7 col-lg-8">
+            <h4 class="mb-4 fw-bold">Shipping Address</h4>
+            <form class="needs-validation" novalidate>
+                <div class="row g-3">
+                    <div class="col-sm-6">
+                        <label for="firstName" class="form-label small fw-bold text-muted">First name</label>
+                        <input type="text" class="form-control rounded-0" id="firstName" placeholder="" required>
+                    </div>
+
+                    <div class="col-sm-6">
+                        <label for="lastName" class="form-label small fw-bold text-muted">Last name</label>
+                        <input type="text" class="form-control rounded-0" id="lastName" placeholder="" required>
+                    </div>
+
+                    <div class="col-12">
+                        <label for="email" class="form-label small fw-bold text-muted">Email <span class="text-muted">(Optional)</span></label>
+                        <input type="email" class="form-control rounded-0" id="email" placeholder="you@example.com">
+                    </div>
+
+                    <div class="col-12">
+                        <label for="address" class="form-label small fw-bold text-muted">Address</label>
+                        <input type="text" class="form-control rounded-0" id="address" placeholder="1234 Main St" required>
+                    </div>
+
+                    <div class="col-md-5">
+                        <label for="country" class="form-label small fw-bold text-muted">Country</label>
+                        <select class="form-select rounded-0" id="country" required>
+                            <option value="">Choose...</option>
+                            <option>United States</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-3">
+                        <label for="zip" class="form-label small fw-bold text-muted">Zip Code</label>
+                        <input type="text" class="form-control rounded-0" id="zip" placeholder="" required>
+                    </div>
+                </div>
+
+                <hr class="my-5">
+
+                <h4 class="mb-4 fw-bold">Payment</h4>
+
+                <div class="my-3">
+                    <div class="form-check">
+                        <input id="credit" name="paymentMethod" type="radio" class="form-check-input" checked required>
+                        <label class="form-check-label" for="credit">Credit card</label>
+                    </div>
+                    <div class="form-check">
+                        <input id="paypal" name="paymentMethod" type="radio" class="form-check-input" required>
+                        <label class="form-check-label" for="paypal">PayPal</label>
+                    </div>
+                </div>
+
+                <div class="row gy-3">
+                    <div class="col-md-6">
+                        <label for="cc-name" class="form-label small fw-bold text-muted">Name on card</label>
+                        <input type="text" class="form-control rounded-0" id="cc-name" placeholder="" required>
+                        <small class="text-muted">Full name as displayed on card</small>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="cc-number" class="form-label small fw-bold text-muted">Credit card number</label>
+                        <input type="text" class="form-control rounded-0" id="cc-number" placeholder="" required>
+                    </div>
+
+                    <div class="col-md-3">
+                        <label for="cc-expiration" class="form-label small fw-bold text-muted">Expiration</label>
+                        <input type="text" class="form-control rounded-0" id="cc-expiration" placeholder="MM/YY" required>
+                    </div>
+
+                    <div class="col-md-3">
+                        <label for="cc-cvv" class="form-label small fw-bold text-muted">CVV</label>
+                        <input type="text" class="form-control rounded-0" id="cc-cvv" placeholder="" required>
+                    </div>
+                </div>
+
+                <hr class="my-5">
+
+                <button class="w-100 btn btn-primary btn-lg rounded-0 py-3 fw-bold" type="submit">Complete Purchase</button>
+            </form>
+        </div>
+
+        <div class="col-md-5 col-lg-4">
+            <div class="position-sticky" style="top: 100px;">
+                <h4 class="d-flex justify-content-between align-items-center mb-4">
+                    <span class="fw-bold">Your Cart</span>
+                    <span class="badge bg-primary rounded-pill">3</span>
+                </h4>
+                <ul class="list-group mb-3 rounded-0 shadow-sm">
+                    <li class="list-group-item d-flex justify-content-between lh-sm py-3">
+                        <div>
+                            <h6 class="my-0">Wireless Pro</h6>
+                            <small class="text-muted">High-fidelity audio</small>
+                        </div>
+                        <span class="text-muted">$249</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between lh-sm py-3">
+                        <div>
+                            <h6 class="my-0">Minimal Watch</h6>
+                            <small class="text-muted">Silver Edition</small>
+                        </div>
+                        <span class="text-muted">$180</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between bg-light py-3">
+                        <div class="text-success">
+                            <h6 class="my-0">Promo code</h6>
+                            <small>EXAMPLECODE</small>
+                        </div>
+                        <span class="text-success">−$20</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between py-3">
+                        <span class="fw-bold">Total (USD)</span>
+                        <strong class="text-primary fs-5">$409</strong>
+                    </li>
+                </ul>
+                
+                <div class="p-3 border bg-white text-center small text-muted">
+                    <i class="bi bi-shield-lock me-2"></i> Secure SSL Encrypted Payment
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

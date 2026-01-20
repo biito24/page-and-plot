@@ -1,0 +1,125 @@
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<style>
+    .nav-tabs .nav-link {
+    color: #8d99ae;
+}
+.nav-tabs .nav-link.active {
+    color: #2b2d42;
+    border-bottom: 2px solid #2b2d42 !important;
+}
+</style>
+<main class="container my-5">
+    <nav aria-label="breadcrumb" class="mb-4">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="#" class="text-decoration-none text-muted">Home</a></li>
+            <li class="breadcrumb-item"><a href="#" class="text-decoration-none text-muted">Electronics</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Premium Headphones</li>
+        </ol>
+    </nav>
+
+    <div class="row g-5">
+        <div class="col-md-6">
+            <div class="mb-3">
+                <img src="https://via.placeholder.com/600x600/edf2f4/2b2d42?text=Main+Product+Image" class="img-fluid w-100 shadow-sm" id="mainImage" alt="Product">
+            </div>
+            <div class="row g-2">
+                <div class="col-3">
+                    <img src="https://via.placeholder.com/150/edf2f4/2b2d42?text=View+1" class="img-fluid border p-1 cursor-pointer" style="cursor: pointer;" alt="Thumb 1">
+                </div>
+                <div class="col-3">
+                    <img src="https://via.placeholder.com/150/edf2f4/2b2d42?text=View+2" class="img-fluid border p-1" style="cursor: pointer;" alt="Thumb 2">
+                </div>
+                <div class="col-3">
+                    <img src="https://via.placeholder.com/150/edf2f4/2b2d42?text=View+3" class="img-fluid border p-1" style="cursor: pointer;" alt="Thumb 3">
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="ps-lg-4">
+                <span class="text-uppercase text-muted small fw-bold">New Arrival</span>
+                <h1 class="display-5 fw-bold mb-3">Premium Wireless Headphones</h1>
+                
+                <div class="d-flex align-items-center mb-3">
+                    <div class="text-warning me-2">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <span class="text-muted small">(4.8 / 5 based on 120 reviews)</span>
+                </div>
+
+                <h2 class="text-primary mb-4 fw-bold">$299.00</h2>
+                
+                <p class="text-muted mb-4">
+                    Experience industry-leading noise cancellation and crystal-clear audio quality. 
+                    Designed for comfort, these headphones feature memory foam ear cushions and 
+                    a 30-hour battery life.
+                </p>
+
+                <div class="mb-4">
+                    <h6 class="fw-bold">Select Color:</h6>
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-dark rounded-circle p-3 border-2 border-primary"></button>
+                        <button class="btn btn-secondary rounded-circle p-3"></button>
+                        <button class="btn btn-light border rounded-circle p-3"></button>
+                    </div>
+                </div>
+
+                <div class="row g-3 align-items-center mb-4">
+                    <div class="col-auto">
+                        <label for="quantity" class="visually-hidden">Quantity</label>
+                        <input type="number" class="form-control text-center" id="quantity" value="1" min="1" style="width: 80px;">
+                    </div>
+                    <div class="col">
+                        <button class="btn btn-primary w-100 py-2 fw-bold text-uppercase">
+                            <i class="bi bi-bag-plus me-2"></i> Add to Cart
+                        </button>
+                    </div>
+                    <div class="col-auto">
+                        <button class="btn btn-outline-secondary py-2 px-3">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <hr class="my-4">
+
+                <ul class="list-unstyled small">
+                    <li class="mb-2"><i class="bi bi-truck me-2 text-primary"></i> Free shipping on orders over $100</li>
+                    <li class="mb-2"><i class="bi bi-shield-check me-2 text-primary"></i> 2-Year Manufacturer Warranty</li>
+                    <li><i class="bi bi-arrow-counterclockwise me-2 text-primary"></i> 30-day hassle-free returns</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-5 pt-5">
+        <div class="col-12">
+            <ul class="nav nav-tabs border-bottom-0" id="productTab" role="tablist">
+                <li class="nav-item">
+                    <button class="nav-link active fw-bold border-0 bg-transparent" id="details-tab" data-bs-toggle="tab" data-bs-target="#details">Product Details</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link fw-bold border-0 bg-transparent" id="specs-tab" data-bs-toggle="tab" data-bs-target="#specs">Specifications</button>
+                </li>
+            </ul>
+            <div class="tab-content border-top p-4" id="productTabContent">
+                <div class="tab-pane fade show active" id="details">
+                    <p>This product is crafted with the highest standards... [Long description here]</p>
+                </div>
+                <div class="tab-pane fade" id="specs">
+                    <table class="table table-sm">
+                        <tr><td>Battery Life</td><td>30 Hours</td></tr>
+                        <tr><td>Weight</td><td>250g</td></tr>
+                        <tr><td>Bluetooth</td><td>Version 5.2</td></tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>

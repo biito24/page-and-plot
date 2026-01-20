@@ -1,0 +1,119 @@
+:root {
+        --primary-color: #2b2d42; /* Deep Navy */
+        --accent-color: #8d99ae;  /* Soft Silver */
+        --light-bg: #edf2f4;      /* Off-white/Gray */
+    }
+
+    body {
+        font-family: 'Inter', sans-serif;
+        color: var(--primary-color);
+    }
+
+    /* Clean Navbar */
+    .navbar {
+        border-bottom: 1px solid #eee;
+    }
+
+    /* Hero Carousel Styling */
+    .carousel-item {
+        height: 500px;
+        background-color: var(--light-bg);
+    }
+
+    .carousel-caption {
+        text-align: left;
+        bottom: 20%;
+        color: var(--primary-color);
+    }
+
+    .hero-img-container {
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .hero-img-container img {
+        max-height: 400px;
+        object-fit: contain;
+    }
+
+    /* Buttons */
+    .btn-primary {
+        background-color: var(--primary-color);
+        border: none;
+        padding: 12px 30px;
+        border-radius: 0; /* Clean square look */
+    }
+
+    .btn-outline-primary {
+        color: var(--primary-color);
+        border-color: var(--primary-color);
+        border-radius: 0;
+    }
+    .nav-tabs .nav-link {
+    color: #8d99ae;
+}
+.nav-tabs .nav-link.active {
+    color: #2b2d42;
+    border-bottom: 2px solid #2b2d42 !important;
+}
+/* Light hover effect for trash icon */
+    .hover-danger:hover {
+        color: #dc3545 !important;
+        transition: color 0.2s;
+    }
+
+    /* Removing default focus ring on input groups */
+    .input-group .form-control:focus {
+        box-shadow: none;
+        border-color: #dee2e6;
+    }
+    
+    /* Order Summary Background Color matching your palette */
+    .bg-light {
+        background-color: #f8f9fa !important;
+    }
+    /* Product card hover effect */
+    .product-card {
+        transition: all 0.3s ease;
+    }
+    
+    .product-card:hover .product-overlay {
+        opacity: 1 !important;
+        transform: translateY(0);
+        transition: all 0.3s ease;
+    }
+
+    .product-overlay {
+        transform: translateY(10px);
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(5px);
+    }
+
+    /* Clean Pagination */
+    .page-link {
+        color: #2b2d42;
+        padding: 10px 20px;
+    }
+
+    .page-item.active .page-link {
+        background-color: #2b2d42;
+        border-color: #2b2d42;
+    }
+    /* Styling the inputs to be slightly gray until focused */
+    .form-control {
+        border-width: 2px;
+        transition: all 0.2s ease-in-out;
+    }
+
+    .form-control:focus {
+        background-color: #fff !important;
+        border-color: #2b2d42;
+        box-shadow: none;
+    }
+
+    /* Social Icon scaling */
+    .bi-google {
+        color: #db4437;
+    }

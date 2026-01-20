@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ModernShop | E-Commerce Template</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        :root {
+        --primary-color: #2b2d42; /* Deep Navy */
+        --accent-color: #8d99ae;  /* Soft Silver */
+        --light-bg: #edf2f4;      /* Off-white/Gray */
+    }
+
+    body {
+        font-family: 'Inter', sans-serif;
+        color: var(--primary-color);
+    }
+
+    /* Clean Navbar */
+    .navbar {
+        border-bottom: 1px solid #eee;
+    }
+
+    /* Hero Carousel Styling */
+    .carousel-item {
+        height: 500px;
+        background-color: var(--light-bg);
+    }
+
+    .carousel-caption {
+        text-align: left;
+        bottom: 20%;
+        color: var(--primary-color);
+    }
+
+    .hero-img-container {
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .hero-img-container img {
+        max-height: 400px;
+        object-fit: contain;
+    }
+
+    /* Buttons */
+    .btn-primary {
+        background-color: var(--primary-color);
+        border: none;
+        padding: 12px 30px;
+        border-radius: 0; /* Clean square look */
+    }
+
+    .btn-outline-primary {
+        color: var(--primary-color);
+        border-color: var(--primary-color);
+        border-radius: 0;
+    }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">MODERN<span class="text-primary">SHOP</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <a href="#" class="text-dark me-3"><i class="bi bi-search"></i></a>
+                    <a href="#" class="text-dark position-relative">
+                        <i class="bi bi-cart3 fs-5"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                            3
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+    </div>
+
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <div class="container h-100">
+                <div class="row h-100 align-items-center">
+                    <div class="col-lg-6">
+                        <h1 class="display-3 fw-bold mb-3">Summer <br>Essentials.</h1>
+                        <p class="lead mb-4">Breathable fabrics and timeless designs for the modern wardrobe.</p>
+                        <div class="d-flex gap-2">
+                            <a href="#" class="btn btn-primary">Shop Collection</a>
+                            <a href="#" class="btn btn-outline-primary">View Lookbook</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 d-none d-lg-block hero-img-container">
+                        <img src="https://via.placeholder.com/600x400/edf2f4/2b2d42?text=New+Arrivals" alt="Slide 1">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <div class="container h-100">
+                <div class="row h-100 align-items-center">
+                    <div class="col-lg-6">
+                        <h1 class="display-3 fw-bold mb-3">Tech <br>Innovated.</h1>
+                        <p class="lead mb-4">Experience the next generation of sound with our ultra-light headphones.</p>
+                        <div class="d-flex gap-2">
+                            <a href="#" class="btn btn-primary">Pre-order Now</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 d-none d-lg-block hero-img-container">
+                        <img src="https://via.placeholder.com/600x400/edf2f4/2b2d42?text=Gadgets" alt="Slide 2">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true" style="filter: invert(1);"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true" style="filter: invert(1);"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+    </header>
+
+    <main class="container my-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="fw-bold">Featured Products</h2>
+            <a href="#" class="text-decoration-none">View All</a>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="card h-100 product-card">
+                    <img src="https://via.placeholder.com/300" class="card-img-top" alt="Product">
+                    <div class="card-body">
+                        <h5 class="card-title h6">Premium Headphones</h5>
+                        <p class="card-text fw-bold text-primary">$199.00</p>
+                        <button class="btn btn-outline-primary btn-sm w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100 product-card">
+                    <img src="https://via.placeholder.com/300" class="card-img-top" alt="Product">
+                    <div class="card-body">
+                        <h5 class="card-title h6">Smart Watch Series 5</h5>
+                        <p class="card-text fw-bold text-primary">$249.00</p>
+                        <button class="btn btn-outline-primary btn-sm w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100 product-card">
+                    <img src="https://via.placeholder.com/300" class="card-img-top" alt="Product">
+                    <div class="card-body">
+                        <h5 class="card-title h6">Minimalist Backpack</h5>
+                        <p class="card-text fw-bold text-primary">$85.00</p>
+                        <button class="btn btn-outline-primary btn-sm w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100 product-card">
+                    <img src="https://via.placeholder.com/300" class="card-img-top" alt="Product">
+                    <div class="card-body">
+                        <h5 class="card-title h6">Bluetooth Speaker</h5>
+                        <p class="card-text fw-bold text-primary">$59.00</p>
+                        <button class="btn btn-outline-primary btn-sm w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-4">MODERNSHOP</h5>
+                    <p class="text-muted">High-quality products delivered to your doorstep. We pride ourselves on customer satisfaction.</p>
+                </div>
+                <div class="col-md-2 offset-md-1">
+                    <h6 class="fw-bold">Links</h6>
+                    <ul class="list-unstyled text-muted">
+                        <li><a href="#" class="text-decoration-none text-muted">Home</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted">Shop</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted">About</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h6 class="fw-bold">Newsletter</h6>
+                    <div class="input-group mb-3">
+                        <input type="text" class="form-control" placeholder="Email Address">
+                        <button class="btn btn-primary">Join</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="mt-4">
+            <p class="text-center text-muted mb-0">&copy; 2026 ModernShop Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
